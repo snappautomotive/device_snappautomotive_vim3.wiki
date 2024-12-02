@@ -23,7 +23,10 @@ The following display has been tested and are considered acceptable
 
 UK Link: https://amzn.to/4egUtOR
 
-Notes;
+### Waveshare 11.6" 1920x1080 LCD Touch IPS Display
+
+UK Link: https://amzn.eu/d/hV32iWa
+
 
 # Flashing a Pre-built Android image
 
