@@ -137,7 +137,9 @@ sudo udevadm control --reload
 sudo udevadm trigger
 ```
 
-You will need to be in the `plugdev` usergroup. If you are not already in that group you should add yourself, then log out, and log back in again.
+On some distributions you will need to be in the `plugdev` usergroup, and if you are not already in that group you should add yourself, then log out, and log back in again. 
+
+If your Linux distribution does not have a `plugdev` group you can remove the `, GROUP="plugdev"` section of each line.
 
 ##### Debian 12
 
