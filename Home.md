@@ -169,7 +169,7 @@ $HOME/khadas-flashing/bin/pip3 install libusb
 ## Flash the Bootloader
 
 > [!Note]
-> Flashing the bootloader only needs to be performed once. Once the bootloader has been setup you will only need to flash the OS images to change between public and SnappOS images.
+> Flashing the bootloader only needs to be performed once. Once the bootloader has been setup you will only need to flash the OS images to change between public and any non-public images you may obtain.
 
 ### Flashing the u-boot bootloader
 
