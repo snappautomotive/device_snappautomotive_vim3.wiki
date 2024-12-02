@@ -1,4 +1,4 @@
-The [Snapp Automotive](https://www.snappautomotive.io/) development kit is based around the [VIM3 board from Khadas](https://www.khadas.com/vim3). The VIM3 is supported in the AOSP, is [listed as a reference board by Google](https://source.android.com/docs/setup/create/devices), and has lots of expansion capabilities, and is supported by a wide community including the [AOSP Devs group](https://aosp-devs.org/), [BayLibre](https://baylibre.com/), and us.
+The [Snapp Automotive](https://www.snappautomotive.io/) development kit is based around the [VIM3 board from Khadas](https://www.khadas.com/vim3). The VIM3 is supported in the AOSP, is [listed as a reference board by Google](https://source.android.com/docs/setup/create/devices), and has lots of expansion capabilities, and is supported by a wide community including the [AOSP Devs group](https://aosp-devs.org/), [BayLibre](https://baylibre.com/), and us here at Snapp Automotive.
 
 # Hardware list
 
