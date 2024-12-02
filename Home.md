@@ -229,3 +229,11 @@ fastboot reboot
 ```
 
 The VIM3 should now reboot into AAOS.
+
+# Building your own image
+
+We recommend joining the [AOSP Devs](https://aosp-devs.org/) community to be part of a group that support, and enhance, the build process.
+
+We have made all of the source materials available to create your own build which will perform in the same way as the prebuilt images above. You can find instructions on how to obtain all of the needed source code in our [public local manifest repository](https://github.com/snappautomotive/firmware-local_manifest).
+
+The target you should use for the vim3 is `snapp_car_vim3`. Most of the versions we support will accept `snapp_car_vim3-userdebug` as the target, but, with Android 15, Google has made a change to the build system, so you will need to use `snapp_car_vim3-ap3a-userdebug`.
