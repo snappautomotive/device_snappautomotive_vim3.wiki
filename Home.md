@@ -33,7 +33,7 @@ Notes;
 
 ## Download a Pre-built image for the right version of Android.
 
-We have two prebuilt images;
+We have the following prebuilt images;
 
 ### Public AAOS builds
 
