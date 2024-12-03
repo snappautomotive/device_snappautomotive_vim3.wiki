@@ -27,6 +27,9 @@ UK Link: https://amzn.to/4egUtOR
 
 UK Link: https://amzn.eu/d/hV32iWa
 
+### Prechen 10.3" 1920x720 IPS Stretched Display
+
+UK Link: https://www.amazon.co.uk/dp/B0DFW5H1SK
 
 # Flashing a Pre-built Android image
 
