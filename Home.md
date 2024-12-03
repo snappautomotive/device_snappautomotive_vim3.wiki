@@ -17,7 +17,7 @@ The board can be powered by a USB connection from a computer, so you should ensu
 > [!Note]
 > Please feel free to raise a [GitHub issue](https://github.com/snappautomotive/device_snappautomotive_vim3/issues) with new displays that you've found to work well.
 
-The following display has been tested and are considered acceptable
+The following displays have been tested and have been demonstrated to work with our AAOS images;
 
 ### Waveshare 10.1" 1280x800 IPS Display
 
