@@ -209,7 +209,9 @@ Windows also doesn't allow python scripts to be executed directly from the comma
 $HOME\khadas-flashing\Scripts\python $HOME\khadas-flashing\Scripts\boot-g12.py u-boot_kvim3_noab.bin 
 ```
 
-When the device reboots into "Fastboot" mode, if you have not previously installed the "Android Bootloader Interface" driver from the Google USB Drivers pack, you will need to manually install them for the device shown as "USB download gadget".
+When the device reboots into "Fastboot" mode, if you have not previously installed the "Android Bootloader Interface" driver from the Google USB Drivers pack, you will need to manually install them for the device shown as "USB download gadget". The manual installation process involves manually selecting the driver (when you are offered the option), then un-checking the "Show compatible hardware" tick box, and then selecting the "Android Bootloader Interface" option from the list.
+
+The VIM3 isn't considered, by Windows, as a compatible device solely because Google only identifies Google devices as compatible in the drivers it distributes. The VIM3 is compatible, but, until Google adds it's fastboot USB IDs to their distributed driver, it won't be shown as such by Windows.
 
 ### Flashing the Android bootloader
 
