@@ -240,6 +240,10 @@ fastboot reboot
 
 The VIM3 should now reboot into AAOS.
 
+## Entering Fastboot mode after the first flashing
+
+Once you have successfully flashed a build, you can enter fastboot mode from the fully booted system by running `adb reboot bootloader`.
+
 # Building your own image
 
 We recommend joining the [AOSP Devs](https://aosp-devs.org/) community to be part of a group that support, and enhance, the build process.
