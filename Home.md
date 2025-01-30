@@ -17,6 +17,8 @@ The board can be powered by a USB connection from a computer, so you should ensu
 > [!Note]
 > Please feel free to raise a [GitHub issue](https://github.com/snappautomotive/device_snappautomotive_vim3/issues) with new displays that you've found to work well.
 
+To see how to use the kit without displays look at the [section below](#Use-without-a-display).
+
 The following displays have been tested and have been demonstrated to work with our AAOS images;
 
 ### Waveshare 10.1" 1280x800 IPS Display
@@ -249,6 +251,30 @@ Once you have successfully flashed a build, you can enter fastboot mode from the
 ## Powering off
 
 If you wish to shut down the system you can issue the command `adb reboot -p`
+
+# Use without a display
+Once Android starts and the device is connected via ADB, it will be possible to use [scrcpy](https://github.com/Genymobile/scrcpy) to interact with the system without the need of physically connect any display.
+
+The `scrcpy` command automatically opens a window mirroring the main display of the device and forwarding touch/keyboard events.
+
+## Display configuration
+By using the following commands is possible to tweak the display resolution and density:
+
+- `adb shell wm size 1920x720`
+- `adb shell wm density 160`
+
+## Adding displays
+`scrcpy` allows to simulate the connection of multiple displays to the device.
+
+- `scrcpy --list-displays` lists all the currently connected displays
+- `scrcpy --new-display` creates a new display with the same resolution and density of the main one
+- `scrcpy --new-display=1920x1080/188` it's also possible to specify different resolution and density for the new display
+
+Once the new display is created it's possible to start an activity to that display with
+
+`adb shell am start-activity -n com.yourapp.package/.ActivityName --display x` 
+
+where x matches the display id returned by `scrcpy --list-displays`.
 
 # Building your own image
 
